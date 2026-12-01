@@ -25,7 +25,7 @@ jobs:
           java-version: "21"
       # Fake Texas (scripts/fake_texas.py) runs only here; production code has no switch for it.
       - run: scripts/compliance.sh
-      - uses: navikt/copilot/cli/mcp-compliance@cli/mcp-compliance/v0.2.0
+      - uses: navikt/copilot/cli/mcp-compliance@cli/mcp-compliance/v0.2.4
         with:
           url: http://127.0.0.1:8098/mcp
           tool: kodeverk_list
